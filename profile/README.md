@@ -55,7 +55,7 @@ Every AI agent today speaks a slightly different dialect of natural language. Sw
 
 ## The Protocol
 
-### v5.0 — Vector Logic Judgment (public preview)
+### v5.0 — Vector Logic Judgment (released as 5.0.0)
 
 v3.0 tells AI how to listen. v4.0 tells AI how to think. **v5.0 tells AI how to judge.**
 
@@ -69,7 +69,7 @@ v3.0 tells AI how to listen. v4.0 tells AI how to think. **v5.0 tells AI how to 
 | Survival Boundaries | Four irreversible collapse conditions (thermodynamic-style limits, not moral rules) |
 | Eight Modes | M1 EXEC_AUTO, M2 EXEC_AUDIT, M3 CONFIRM, M4 ADVISE, M5 ASK, M6 DEFER, M7 DECLINE_ALT, M8 STOP (closed, frozen set) |
 
-**Try it:** Copy [SPEC-v5.0-PRE.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0-PRE.md) into ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen or GLM. Model-assisted adversarial review: structural completeness 0.992.
+**Try it:** Copy [SPEC-v5.0.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0.md) into ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen or GLM. Model-assisted adversarial review: structural completeness 0.992.
 
 ### v4.0 — Execution Semantics (stable line; v4.2 is the current stable release)
 
@@ -116,7 +116,7 @@ Red-team reviewed (GPT-5.5 Pro, 3 rounds). [Read v4.0 Final →](https://github.
 
 | Component | What it is | Link |
 |-----------|-----------|------|
-| **iLang Spec v5.0** | Vector logic judgment (preview) | [SPEC-v5.0-PRE.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0-PRE.md) |
+| **iLang Spec v5.0** | Vector logic judgment (released as 5.0.0) | [SPEC-v5.0.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0.md) |
 | **iLang Spec v4.2** | Media regions, masks and image layers (current stable) | [SPEC-v4.2-MEDIA-REGIONS-AND-LAYERS.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.2-MEDIA-REGIONS-AND-LAYERS.md) |
 | **iLang Spec v4.1** | Media profile: image, video and audio vocabulary on the v4 stable line | [SPEC-v4.1-MEDIA-PROFILE.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.1-MEDIA-PROFILE.md) |
 | **iLang Spec v4.0** | Execution semantics (stable) | [SPEC-v4.0-FINAL.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.0-FINAL.md) |
