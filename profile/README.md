@@ -57,7 +57,7 @@ Every AI agent today speaks a slightly different dialect of natural language. Sw
 
 ## The Protocol
 
-### v5.0 — Vector Logic Judgment (released as 5.0.0)
+### v5.0 — Vector Logic Judgment (released as 5.0.0, revised since: the current release is the first row of the [ilang-spec version table](https://github.com/ilang-ai/ilang-spec#version-history))
 
 v3.0 tells AI how to listen. v4.0 tells AI how to think. **v5.0 tells AI how to judge.**
 
