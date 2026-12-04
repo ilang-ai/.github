@@ -10,7 +10,7 @@
 [![npm](https://img.shields.io/npm/v/@i-language/spec?style=for-the-badge&label=npm&labelColor=0a0d16&color=d4a858)](https://www.npmjs.com/package/@i-language/spec)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-i--Lang-d4a858?style=for-the-badge&labelColor=0a0d16)](https://huggingface.co/i-Lang)
 [![Reddit](https://img.shields.io/badge/Reddit-r%2FiLang-d4a858?style=for-the-badge&labelColor=0a0d16)](https://www.reddit.com/r/iLang/)
-[![License](https://img.shields.io/badge/License-MIT-1e3a8a?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-1e3a8a?style=for-the-badge)](https://github.com/ilang-ai/ilang-spec/blob/main/LICENSE)
 
 | Official site | Specification | Concept DOI | Creator | Company |
 |---------------|---------------|-------------|---------|---------|
@@ -57,7 +57,7 @@ Every AI agent today speaks a slightly different dialect of natural language. Sw
 
 ## The Protocol
 
-### v5.0 — Vector Logic Judgment (released as 5.0.0, revised since: the current release is the first row of the [ilang-spec version table](https://github.com/ilang-ai/ilang-spec#version-history))
+### v5.0 — Vector Logic Judgment (released as 5.0.0, revised since: the current release is 5.1.3, 2026-11-30/12-01; full history in the [ilang-spec version table](https://github.com/ilang-ai/ilang-spec#version-history))
 
 v3.0 tells AI how to listen. v4.0 tells AI how to think. **v5.0 tells AI how to judge.**
 
@@ -118,13 +118,13 @@ Red-team reviewed (GPT-5.5 Pro, 3 rounds). [Read v4.0 Final →](https://github.
 
 | Component | What it is | Link |
 |-----------|-----------|------|
-| **iLang Spec v5.0** | Vector logic judgment (released as 5.0.0) | [SPEC-v5.0.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0.md) |
+| **iLang Spec v5.0** | Vector logic judgment (current release 5.1.3) | [SPEC-v5.0.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0.md) |
 | **iLang Spec v4.2** | Media regions, masks and image layers (current stable) | [SPEC-v4.2-MEDIA-REGIONS-AND-LAYERS.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.2-MEDIA-REGIONS-AND-LAYERS.md) |
 | **iLang Spec v4.1** | Media profile: image, video and audio vocabulary on the v4 stable line | [SPEC-v4.1-MEDIA-PROFILE.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.1-MEDIA-PROFILE.md) |
 | **iLang Spec v4.0** | Execution semantics (stable) | [SPEC-v4.0-FINAL.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.0-FINAL.md) |
 | **iLang Spec v3.0** | Communication format (stable) | [SPEC.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC.md) |
 | **iLang Dict** | 88 verbs, 13 Greek aliases, 29 core modifiers plus a 20-key media profile, 25 entities | [ilang-dict](https://github.com/ilang-ai/ilang-dict) |
-| **IML (I-Lang Machine Layer)** | Experimental machine form of iLang v4.x documents, operation chains and declarations, fixed-width codes derived from the canon; 0.5 released, not part of the canon | [iml-protocol](https://github.com/ilang-ai/iml-protocol) |
+| **IML (I-Lang Machine Layer)** | Machine form of iLang v4.x documents, operation chains and declarations, fixed-width codes derived from the canon; IML 0.6 is the current stable version (0.6.2), not part of the canon | [iml-protocol](https://github.com/ilang-ai/iml-protocol) |
 | **iLang Conformance** | Test suite: gold corpora for the grammar, execution and judgment tracks with a standard-library runner and scorer; any vendor model API can be tested; 45 model runs scored 18-20 September 2026, 34 of them complete and ranked, none at L1 yet | [ilang-conformance](https://github.com/ilang-ai/ilang-conformance) / [scoreboard](https://github.com/ilang-ai/ilang-conformance/blob/main/report/SCOREBOARD.md) |
 | **iLang Benchmark** | Open harness: 30 test cases, 6 categories; real-model results in progress | [ilang-Benchmark](https://github.com/ilang-ai/ilang-Benchmark) |
 | **npm** | `npm install @i-language/spec` | [@i-language/spec](https://www.npmjs.com/package/@i-language/spec) |
@@ -140,10 +140,17 @@ Red-team reviewed (GPT-5.5 Pro, 3 rounds). [Read v4.0 Final →](https://github.
 | [**AutoCode**](https://github.com/ilang-ai/autocode) | You say it. AutoCode ships it. 48 skills. Code to deployment in one session. iLang v5.0 judgment + secret-safe deploys. Free forever. |
 | [**iReview**](https://github.com/ilang-ai/iReview) | AI-to-AI code review with iLang v5.0 vector judgment. Any model reviews your code; severity judged across dimensions, not keyword-matched. |
 | [**OpenClaw Skills**](https://github.com/ilang-ai/ilang-openclaw) | iLang skills for OpenClaw, Hermes, and any AI agent. 88 verbs, zero install, zero ambiguity. |
-| [**Mem-Forever**](https://github.com/ilang-ai/Mem-Forever) | Every AI tool forgets you after every session. This repo doesn't. Ever. Zero install, zero config. Just fork and your AI remembers everything, everywhere, forever. |
+| [**Mem-Forever**](https://github.com/ilang-ai/Mem-Forever) | Every AI tool forgets you after every session. This repo doesn't. Use it as a template, make it private, and your AI remembers you across sessions, tools and models (3.3.2). |
 | [**ZeroCode**](https://github.com/ilang-ai/trae) | 40 Chinese skills for Trae / VS Code. Zero code, zero config, zero English. |
 | [**TelegramGuard**](https://github.com/ilang-ai/TelegramGuard) | AI-powered Telegram group guardian. Anti-spam, vision, chat — all driven by iLang Prompt Spec. Fork → fill 2 secrets → deploy. Zero cost. |
 | [**AI See**](https://i.ilang.ai) | Give your AI eyes. `i.ilang.ai/https://any-url` into any conversation. |
+| [**ilang**](https://github.com/ilang-ai/ilang) | The iLang loader: gives any model the official iLang runtime, verified and cached (1.1.5). |
+| [**ilang-judge**](https://github.com/ilang-ai/ilang-judge) | The v5.0 judgment layer as a service: `POST /v1/judge`, observer plugins for Hermes and LangBot (0.3.2). |
+| [**ilang-guide**](https://github.com/ilang-ai/ilang-guide) | ilang.guide: how to set up iLang on your agent, one host per page. |
+| [**ilang-media-timeline**](https://github.com/ilang-ai/ilang-media-timeline) | Word-anchored video timeline engine for iLang blueprints; every file sealed with its Media-Chain 1.2 record (0.2.0). |
+| [**ilang-research**](https://github.com/ilang-ai/ilang-research) | research.ilang.ai, the research site. |
+| [**ilang.ai**](https://github.com/ilang-ai/ilang.ai) | Source of the official site and its agent-readable layer. |
+| [**open-webui**](https://github.com/ilang-ai/open-webui) | FluxPath: Open WebUI plus an iLang v5.0 judgment filter. |
 
 ---
 
