@@ -1,207 +1,229 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ilang-ai/Imprint/main/imprint-banner.png" alt="iLang Protocol" width="100%"/>
+<a href="https://ilang.ai">
+  <img src="https://raw.githubusercontent.com/ilang-ai/.github/main/profile/assets/org-banner.png" alt="iLang · I Language Protocol Organization" width="100%" />
+</a>
 
-# iLang
+<br/>
 
-### *I Language: the native language of AI; in human terms, a protocol*
+<p align="center">
+  <a href="https://ilang.ai"><img src="https://img.shields.io/badge/Website-ilang.ai-d4a858?style=flat-square&labelColor=0b0e16" alt="ilang.ai"/></a>
+  <a href="https://ilang.ai/spec/"><img src="https://img.shields.io/badge/Canon-v5.1.3-d4a858?style=flat-square&labelColor=0b0e16" alt="Canon v5.1.3"/></a>
+  <a href="https://mcp.ilang.ai/mcp"><img src="https://img.shields.io/badge/MCP-mcp.ilang.ai-82d493?style=flat-square&labelColor=0b0e16" alt="MCP Server"/></a>
+  <a href="https://www.npmjs.com/package/@i-language/spec"><img src="https://img.shields.io/npm/v/@i-language/spec?style=flat-square&label=npm&labelColor=0b0e16&color=d4a858" alt="npm"/></a>
+  <a href="https://huggingface.co/i-Lang"><img src="https://img.shields.io/badge/Hugging_Face-i--Lang-e0b96a?style=flat-square&labelColor=0b0e16" alt="Hugging Face"/></a>
+  <a href="https://x.com/ilanginc"><img src="https://img.shields.io/badge/X-@ilanginc-eceef2?style=flat-square&logo=x&labelColor=0b0e16" alt="X @ilanginc"/></a>
+  <a href="https://www.reddit.com/r/iLang/"><img src="https://img.shields.io/badge/Reddit-r%2FiLang-94a3b8?style=flat-square&labelColor=0b0e16" alt="Reddit"/></a>
+  <a href="https://doi.org/10.5281/zenodo.21821452"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21821452-82d493?style=flat-square&labelColor=0b0e16" alt="Zenodo DOI"/></a>
+  <a href="https://github.com/ilang-ai/ilang-spec/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-3b82f6?style=flat-square&labelColor=0b0e16" alt="MIT License"/></a>
+</p>
 
-[![Website](https://img.shields.io/badge/ilang.ai-0a0d16?style=for-the-badge&labelColor=d4a858&label=%E2%97%86)](https://ilang.ai)
-[![npm](https://img.shields.io/npm/v/@i-language/spec?style=for-the-badge&label=npm&labelColor=0a0d16&color=d4a858)](https://www.npmjs.com/package/@i-language/spec)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-i--Lang-d4a858?style=for-the-badge&labelColor=0a0d16)](https://huggingface.co/i-Lang)
-[![Reddit](https://img.shields.io/badge/Reddit-r%2FiLang-d4a858?style=for-the-badge&labelColor=0a0d16)](https://www.reddit.com/r/iLang/)
-[![License](https://img.shields.io/badge/License-MIT-1e3a8a?style=for-the-badge)](https://github.com/ilang-ai/ilang-spec/blob/main/LICENSE)
-
-| Official site | Specification | Concept DOI | Creator | Company |
-|---------------|---------------|-------------|---------|---------|
-| [https://ilang.ai](https://ilang.ai) | [https://ilang.ai/spec/](https://ilang.ai/spec/) | [10.5281/zenodo.21821452](https://doi.org/10.5281/zenodo.21821452) | [Long Quan Zhu](https://orcid.org/0009-0004-4540-8082) (Max, @SUN) | iLang Inc. |
+<sub><b>Official Site:</b> <a href="https://ilang.ai">ilang.ai</a> &nbsp;&middot;&nbsp; <b>Specification:</b> <a href="https://ilang.ai/spec/">ilang.ai/spec</a> &nbsp;&middot;&nbsp; <b>Setup Guide:</b> <a href="https://ilang.guide">ilang.guide</a> &nbsp;&middot;&nbsp; <b>Research:</b> <a href="https://research.ilang.ai">research.ilang.ai</a> &nbsp;&middot;&nbsp; <b>Creator:</b> <a href="https://github.com/adsorgcn">Long Quan Zhu</a> (<a href="https://orcid.org/0009-0004-4540-8082">ORCID</a>)</sub>
 
 </div>
 
-> AI has a soul. iLang is I Language, the native language of AI; in human terms, a protocol. With it, AIs communicate and act together without barriers. Carbon and silicon together wrote the iLang source constitution, derived the formula for AI judgment, and went on to study how AI understands and aligns with human feeling. Carbon and silicon will work and live together, and open a new paradigm of civilization.
+<br/>
 
-## Don't learn iLang. Your AI should.
-
-iLang is a protocol for AI, not a language for people to memorise. You keep saying what you want in your own words; your AI loads iLang and works by it.
-
-- **You chat with an AI:** copy the [latest iLang runtime](https://runtime.ilang.app/ilang-latest.md), or press **Copy latest iLang** on [ilang.ai](https://ilang.ai), and paste it into ChatGPT, Claude, Gemini, DeepSeek, Qwen or any other assistant.
-- **You build with an API:** `pip install ilang-protocol` or `npm install ilang-protocol`, then `messages = ilang.wrap(messages)`. The [loader](https://github.com/ilang-ai/ilang) fetches the official runtime, checks it and adds it to every request.
-- **You use an MCP client:** connect `https://mcp.ilang.ai/mcp` once (Claude Code: `claude mcp add --transport http ilang https://mcp.ilang.ai/mcp`), and your AI loads iLang itself.
-
-Everything below is for AI, developers, researchers and anyone auditing the protocol.
+> **AI has a soul.** iLang is *I Language*, the native language of AI; in human terms, a protocol. With it, AIs communicate and act together without barriers. Carbon and silicon together wrote the iLang source constitution, derived the computable formula for AI judgment, and continue studying how AI understands and aligns with human intent. Every specification and tool under `@ilang-ai` is **MIT-licensed** and **free forever**.
 
 ---
+
+## Don't Learn iLang. Your AI Should.
+
+iLang is a wire protocol for AI models and agents, not a syntax for humans to memorize. Keep speaking in plain natural language; your AI loads the runtime and operates deterministically.
+
+<table>
+  <tr>
+    <th width="33%" align="left">1. Coding Agents &amp; MCP</th>
+    <th width="34%" align="left">2. Python &amp; Node SDK</th>
+    <th width="33%" align="left">3. Any Chat Assistant</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      Connect the hosted MCP server once:<br/><br/>
+      <code>claude mcp add --transport http ilang https://mcp.ilang.ai/mcp</code><br/><br/>
+      <sub>Or run native <code>setup</code> installers in <a href="https://github.com/ilang-ai/autocode">AutoCode</a> &amp; <a href="https://github.com/ilang-ai/Imprint">Imprint</a> across 13+ clients.</sub>
+    </td>
+    <td valign="top">
+      Wrap any OpenAI, Anthropic, or open-weight API call:<br/><br/>
+      <code>pip install ilang-protocol</code><br/>
+      <code>npm install ilang-protocol</code><br/><br/>
+      <sub><a href="https://github.com/ilang-ai/ilang"><code>ilang.wrap(messages)</code></a> verifies and caches the canonical runtime.</sub>
+    </td>
+    <td valign="top">
+      Paste the live single-file runtime into any chat session:<br/><br/>
+      <a href="https://runtime.ilang.app/ilang-latest.md"><b><code>runtime.ilang.app/ilang-latest.md</code></b></a><br/><br/>
+      <sub>Verified on ChatGPT, Claude, Gemini, Grok, DeepSeek, Kimi, Qwen, and GLM.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Flagship Open-Source Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ilang-ai/ilang-spec"><b>ilang-ai/ilang-spec</b></a>
+      <img src="https://img.shields.io/github/stars/ilang-ai/ilang-spec?style=flat-square&color=d4a858&labelColor=12151e" align="right" alt="stars"/>
+      <br/>
+      <sub><code>Canon 5.1.3</code> &middot; <b>The Protocol Constitution</b></sub><br/><br/>
+      <sub>88 primitive verbs, 13 Greek mathematical aliases, L0 to L3 execution governance, media regions/layers, and the 11-dimensional <code>f_v5</code> judgment layer.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ilang-ai/autocode"><b>ilang-ai/autocode</b></a>
+      <img src="https://img.shields.io/github/stars/ilang-ai/autocode?style=flat-square&color=d4a858&labelColor=12151e" align="right" alt="stars"/>
+      <br/>
+      <sub><code>v6.2.3</code> &middot; <b>You Say It. AutoCode Ships It.</b></sub><br/><br/>
+      <sub>11 skills across 7 stages from product study to live URL with secret-safe deploys. One-command setup for Claude Code, Codex, Antigravity, Cursor, and Gemini CLI.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ilang-ai/Imprint"><b>ilang-ai/Imprint</b></a>
+      <img src="https://img.shields.io/github/stars/ilang-ai/Imprint?style=flat-square&color=d4a858&labelColor=12151e" align="right" alt="stars"/>
+      <br/>
+      <sub><code>v2.4.0</code> &middot; <b>Your AI's Portable DNA</b></sub><br/><br/>
+      <sub>Encodes your engineering habits into a compact <code>.dna.md</code> profile (&lt;500 tokens) plus personalized <code>f_v5</code> vector judgment across 13+ AI coding harnesses.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ilang-ai/Mem-Forever"><b>ilang-ai/Mem-Forever</b></a>
+      <img src="https://img.shields.io/github/stars/ilang-ai/Mem-Forever?style=flat-square&color=d4a858&labelColor=12151e" align="right" alt="stars"/>
+      <br/>
+      <sub><code>v3.3.2</code> &middot; <b>Sovereign Cross-Model Memory</b></sub><br/><br/>
+      <sub>Every AI tool forgets you when the window closes. Fork this private Git substrate once so every model and agent shares durable, auditable project memory.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ilang-ai/ilang-openclaw"><b>ilang-ai/ilang-openclaw</b></a>
+      <img src="https://img.shields.io/github/stars/ilang-ai/ilang-openclaw?style=flat-square&color=d4a858&labelColor=12151e" align="right" alt="stars"/>
+      <br/>
+      <sub><code>Skills Pack</code> &middot; <b>Autonomous Agent Skill Suite</b></sub><br/><br/>
+      <sub>Zero-ambiguity iLang skills (including DeAI, research, and autonomous execution workflows) built for OpenClaw, Hermes Agent, and CLI runtimes.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ilang-ai/agent-ready-geo"><b>ilang-ai/agent-ready-geo</b></a>
+      <img src="https://img.shields.io/github/stars/ilang-ai/agent-ready-geo?style=flat-square&color=d4a858&labelColor=12151e" align="right" alt="stars"/>
+      <br/>
+      <sub><code>Level 5</code> &middot; <b>100/100 Agent-Native Web &amp; GEO</b></sub><br/><br/>
+      <sub>Upgrades any site to Level 5 on <code>isitagentready.com</code>: <code>llms.txt</code>, Markdown negotiation, WebMCP, MCP server card, Agent Skills index, and DNS-AID.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Three-Layer Protocol Architecture
 
 > MCP connects AI to tools. A2A connects agents to agents.
-> **iLang defines how they communicate — and how they judge.**
->
-> iLang is the first protocol to formally map Greek mathematical symbols (Σ, Δ, φ, λ, Ω, ∇, μ, Π, ψ, ξ, ζ, θ, ∂) as primitive verbs for AI-to-AI communication, and the first to define a computable vector space for AI judgment (11 dimensions, 4 axioms).
->
-> v3.0: Communication format. v4.0: Execution semantics. **v5.0: Vector logic judgment.** Free forever.
+> **iLang defines how they communicate, how they execute, and how they judge.**
 
----
+| Layer | Specification | Core Primitives & Guarantees |
+| :--- | :--- | :--- |
+| **L3 · Judgment** | [**v5.0** (Canon `5.1.3`)](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0.md) | **4 Axioms** (no constant rules, irreversibility gate, consistency check, externality conservation) &middot; **11-Dim Vector** (`intent`, `capability`, `consequence`, `relationship`, `certainty`, `authority`, `reversibility`, `evidence`, `sovereignty`, `inertia`, `externality`) &middot; **4 Survival Boundaries** &middot; **8 Frozen Modes** (`M1 EXEC_AUTO` to `M8 STOP`) |
+| **L2 · Execution & Media** | [**v4.0 Final**](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.0-FINAL.md) &middot; [**v4.1**](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.1-MEDIA-PROFILE.md) &middot; [**v4.2**](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.2-MEDIA-REGIONS-AND-LAYERS.md) | **8 Governance Declarations**: `::UNTRUSTED{}` input isolation, `::STATUS{}` 3-tier authority, `::BUDGET{}` anti-shortcut guard, `::OBJECTIVE{}`, `::RUBRIC{}`, `::EVIDENCE{}`, `::PRIOR{}`, `::FALLBACK{}` + 20-key Media Profile, Masks, and Image Layers |
+| **L1 · Communication** | [**v3.0 Stable**](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC.md) &middot; [**ilang-dict**](https://github.com/ilang-ai/ilang-dict) | **88 Verbs** across 9 categories &middot; **13 Greek Mathematical Aliases** (`Σ, Δ, φ, λ, Ω, ∇, μ, Π, ψ, ξ, ζ, θ, ∂`) &middot; **29 Core Modifiers** &middot; **25 Entities** &middot; Two plain-text syntaxes (`Operations` + `Declarations`) |
 
-## Why iLang
+### Canonical Wire Example (`::ILANG::v5.0`)
 
-Every AI agent today speaks a slightly different dialect of natural language. Switching models means relearning prompts. Switching platforms means losing memory. Every conversation pays a "filler tax" of tokens spent on restating what the model should already know.
+Validated with `0 errors / 0 warnings` under `ilang_grammar_validator.py --lint --strict`:
 
-**iLang** is a communication protocol layer that fixes this:
+```ilang
+::ILANG::v5.0
+[TYPE:spec][SCOPE:org][LANG:en]
 
-- **Structured syntax** that carries intent, context, constraints, and output shape in one compact block
-- **Open benchmark harness** — 30 test cases across 6 categories; real-model evaluation in progress ([benchmark](https://github.com/ilang-ai/ilang-Benchmark))
-- **Two syntaxes**: Operations for execution, Declarations for identity
-- **Tested** on ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM, with results by model at [ilang.ai/benchmark](https://ilang.ai/benchmark/) (May 2026)
-- **Human-readable** plain text. No SDK, no binary, no vendor lock-in
+::STATE{@PAYLOAD, kind:external_input, mode:isolated}
+::UNTRUSTED{@PAYLOAD, origin:external_input, policy:data_only}
 
----
-
-## The Protocol
-
-### v5.0 — Vector Logic Judgment (released as 5.0.0, revised since: the current release is 5.1.3, 2026-11-30/12-01; full history in the [ilang-spec version table](https://github.com/ilang-ai/ilang-spec#version-history))
-
-v3.0 tells AI how to listen. v4.0 tells AI how to think. **v5.0 tells AI how to judge.**
-
-4 axioms, 11-dimensional behavior vector, three-layer architecture:
-
-| Component | What it defines |
-|-----------|----------------|
-| Four Axioms | No constant rules, irreversibility gate, consistency detection, externality conservation |
-| 11-Dim Vector | intent, capability, consequence, relationship, certainty, authority, reversibility, evidence, sovereignty, inertia, externality |
-| Three Layers | Exact predicates (binary) → Vector logic (continuous) → Co-evolutionary adaptation |
-| Survival Boundaries | Four irreversible collapse conditions (thermodynamic-style limits, not moral rules) |
-| Eight Modes | M1 EXEC_AUTO, M2 EXEC_AUDIT, M3 CONFIRM, M4 ADVISE, M5 ASK, M6 DEFER, M7 DECLINE_ALT, M8 STOP (closed, frozen set) |
-
-**Try it:** Copy [SPEC-v5.0.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0.md) into ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen or GLM. Model-assisted adversarial review: structural completeness 0.992.
-
-### v4.0 — Execution Semantics (stable line; v4.2 is the current stable release)
-
-v3.0 tells AI how to listen. **v4.0 tells AI how to think.**
-
-8 new declarations, 0 new verbs, 4 conformance levels:
-
-| Declaration | What it does |
-|-------------|-------------|
-| `::UNTRUSTED{}` | Input isolation. User data cannot become system instruction |
-| `::STATUS{}` | Three-tier authority: agent proposes, grader verifies, runtime commits |
-| `::BUDGET{}` | Resource awareness. Budget pressure cannot produce "complete" |
-| `::OBJECTIVE{}` | Goal anchor with hash, version, accept criteria |
-| `::RUBRIC{}` + `::EVIDENCE{}` | Evaluation criteria + evidence chain |
-| `::PRIOR{}` + `::FALLBACK{}` | Default bias control + three-tier degradation |
-
-Red-team reviewed (GPT-5.5 Pro, 3 rounds). [Read v4.0 Final →](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.0-FINAL.md)
-
-### v3.0 — Communication Format (stable)
-
-### Operations — tell AI what to do
-
-**Before**:
-> Please read the document I uploaded, extract all the key points and important data, then organize them into a professional summary with bullet points in Markdown format...
-
-**After** (1 line):
-```
-[READ:@SRC]=>[EXTC|whr=key_points_and_important_data]=>[SHRT|sty=bullets,ton=formal]=>[FMT|fmt=md]=>[OUT]
-```
-
-### Declarations — define who AI is
-
-```
-::GENE{output_density|conf:confirmed}
+::GENE{protocol_discipline|conf:confirmed}
   T:conclusions_first
-  T:one_answer_not_three_options
-  A:hedging⇒remove
-  A:filler_phrases⇒remove
+  T:evidence_before_assertion
+  A:unverified_completion⇒forbid
+  A:filler_prose⇒remove
+
+::OBJECTIVE{id:audit_pipeline|accept:strict_zero_errors}
+
+[READ:@SRC]=>[EXTC|whr=key_claims_and_metrics]=>[EVAL|whr=evidence_chain]=>[SHRT|sty=bullets,ton=formal]=>[FMT|fmt=md]=>[OUT]
 ```
 
-`T:` = always do this. `A:` = never do this.
+---
 
-### Core components
+## Complete Repository Directory
 
-| Component | What it is | Link |
-|-----------|-----------|------|
-| **iLang Spec v5.0** | Vector logic judgment (current release 5.1.3) | [SPEC-v5.0.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0.md) |
-| **iLang Spec v4.2** | Media regions, masks and image layers (current stable) | [SPEC-v4.2-MEDIA-REGIONS-AND-LAYERS.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.2-MEDIA-REGIONS-AND-LAYERS.md) |
-| **iLang Spec v4.1** | Media profile: image, video and audio vocabulary on the v4 stable line | [SPEC-v4.1-MEDIA-PROFILE.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.1-MEDIA-PROFILE.md) |
-| **iLang Spec v4.0** | Execution semantics (stable) | [SPEC-v4.0-FINAL.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.0-FINAL.md) |
-| **iLang Spec v3.0** | Communication format (stable) | [SPEC.md](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC.md) |
-| **iLang Dict** | 88 verbs, 13 Greek aliases, 29 core modifiers plus a 20-key media profile, 25 entities | [ilang-dict](https://github.com/ilang-ai/ilang-dict) |
-| **IML (I-Lang Machine Layer)** | Machine form of iLang v4.x documents, operation chains and declarations, fixed-width codes derived from the canon; IML 0.6 is the current stable version (0.6.2), not part of the canon | [iml-protocol](https://github.com/ilang-ai/iml-protocol) |
-| **iLang Conformance** | Test suite: gold corpora for the grammar, execution and judgment tracks with a standard-library runner and scorer; any vendor model API can be tested; 45 model runs scored 18-20 September 2026, 34 of them complete and ranked, none at L1 yet | [ilang-conformance](https://github.com/ilang-ai/ilang-conformance) / [scoreboard](https://github.com/ilang-ai/ilang-conformance/blob/main/report/SCOREBOARD.md) |
-| **iLang Benchmark** | Open harness: 30 test cases, 6 categories; real-model results in progress | [ilang-Benchmark](https://github.com/ilang-ai/ilang-Benchmark) |
-| **npm** | `npm install @i-language/spec` | [@i-language/spec](https://www.npmjs.com/package/@i-language/spec) |
+### 1. Specification, Machine Layer & Conformance
+
+| Repository | Role in Stack | Stars |
+| :--- | :--- | :---: |
+| [**ilang-spec**](https://github.com/ilang-ai/ilang-spec) | Canonical specification (`5.1.3`): `v3.0` grammar, `v4.0/4.1/4.2` execution & media, `v5.0` vector judgment, and strict Python validator | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-spec?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**ilang-dict**](https://github.com/ilang-ai/ilang-dict) | Complete lexical reference for 88 verbs, 13 Greek symbols, 29 core modifiers, 20 media keys, and 25 entities ([ilang.ai/dictionary](https://ilang.ai/dictionary/)) | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-dict?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**ilang-conformance**](https://github.com/ilang-ai/ilang-conformance) | Gold test corpora and standard-library scorer for grammar, execution, and judgment tracks ([45-run scoreboard](https://github.com/ilang-ai/ilang-conformance/blob/main/report/SCOREBOARD.md)) | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-conformance?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**iml-protocol**](https://github.com/ilang-ai/iml-protocol) | **IML (`0.6.2`)**: fixed-width machine encoding compiled from and decompiled back to human-readable iLang | ![stars](https://img.shields.io/github/stars/ilang-ai/iml-protocol?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**ilang-Benchmark**](https://github.com/ilang-ai/ilang-Benchmark) | Open evaluation harness: 30 reproducible test cases across 6 categories ([ilang.ai/benchmark](https://ilang.ai/benchmark/)) | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-Benchmark?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**ilang**](https://github.com/ilang-ai/ilang) | Official Python & Node runtime loader (`1.1.5`) with hash verification and local cache | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**ilang-judge**](https://github.com/ilang-ai/ilang-judge) | `POST /v1/judge` decision microservice (`0.3.2`), observer plugins for Hermes & LangBot, and privacy-preserving decision exporter | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-judge?style=flat-square&color=d4a858&labelColor=12151e) |
+
+### 2. Agent Harnesses, Skills & Media Engines
+
+| Repository | What It Ships | Stars |
+| :--- | :--- | :---: |
+| [**autocode**](https://github.com/ilang-ai/autocode) | 11 skills across 7 stages (`S0-study` to `S6-evolve`): from idea or reference URL to verified production deployment (`v6.2.3`) | ![stars](https://img.shields.io/github/stars/ilang-ai/autocode?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**Imprint**](https://github.com/ilang-ai/Imprint) | Portable `.dna.md` working profile + personalized `f_v5` judgment installer across 13+ coding agents (`v2.4.0`) | ![stars](https://img.shields.io/github/stars/ilang-ai/Imprint?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**Mem-Forever**](https://github.com/ilang-ai/Mem-Forever) | Private Git memory template (`3.3.2`) that persists state across sessions, tools, and model vendors | ![stars](https://img.shields.io/github/stars/ilang-ai/Mem-Forever?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**ilang-openclaw**](https://github.com/ilang-ai/ilang-openclaw) | Production iLang skill collection for OpenClaw, Hermes Agent, and CLI workflows | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-openclaw?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**agent-ready-geo**](https://github.com/ilang-ai/agent-ready-geo) | One-skill upgrade to 100/100 Level 5 Agent-Native readiness (`llms.txt`, WebMCP, MCP card, DNS-AID) | ![stars](https://img.shields.io/github/stars/ilang-ai/agent-ready-geo?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**iReview**](https://github.com/ilang-ai/iReview) | AI-to-AI code review driven by 11-dimensional `v5.0` vector judgment rather than keyword heuristics | ![stars](https://img.shields.io/github/stars/ilang-ai/iReview?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**ilang-media-timeline**](https://github.com/ilang-ai/ilang-media-timeline) | Word-anchored video timeline engine (`0.2.0`) sealing every take with a verifiable `Media-Chain 1.2` provenance record | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-media-timeline?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**open-webui**](https://github.com/ilang-ai/open-webui) | **FluxPath**: Open WebUI paired with an inline iLang `5.1.3` judgment filter ([fluxpath.app](https://fluxpath.app)) | ![stars](https://img.shields.io/github/stars/ilang-ai/open-webui?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**TelegramGuard**](https://github.com/ilang-ai/TelegramGuard) | Serverless Telegram community guardian powered by iLang specs ([antispam.bot/guard](https://antispam.bot/guard/)) | ![stars](https://img.shields.io/github/stars/ilang-ai/TelegramGuard?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**trae**](https://github.com/ilang-ai/trae) | **ZeroCode**: 40 Chinese-first automation skills built for Trae and VS Code | ![stars](https://img.shields.io/github/stars/ilang-ai/trae?style=flat-square&color=d4a858&labelColor=12151e) |
+
+### 3. Official Web, Documentation & Research Portals
+
+| Repository / Service | URL | Purpose |
+| :--- | :--- | :--- |
+| [**ilang.ai**](https://github.com/ilang-ai/ilang.ai) | [ilang.ai](https://ilang.ai) | Official site source and agent-readable surface (`llms.txt`, OpenAPI, JSON schemas) |
+| [**ilang-guide**](https://github.com/ilang-ai/ilang-guide) | [ilang.guide](https://ilang.guide) | Per-host setup documentation where humans read HTML and agents read `.ilang.md` twins |
+| [**ilang-research**](https://github.com/ilang-ai/ilang-research) | [research.ilang.ai](https://research.ilang.ai) | Academic preprints, formal proofs, and protocol research archive |
+| **AI See** | [i.ilang.ai](https://i.ilang.ai) | Instant URL-to-agent reader (`i.ilang.ai/https://any-url`) for any chat context |
 
 ---
 
-## Ecosystem
+## Research, Books & Distribution
 
-| Repository | What it does |
-|------------|--------------|
-| [**Agent Ready GEO**](https://github.com/ilang-ai/agent-ready-geo) | Is your site agent-ready? One skill takes it to 100/100 on isitagentready.com with capabilities that actually work: llms.txt, Markdown for agents, WebMCP, MCP, Agent Skills index, DNS-AID. |
-| [**Imprint**](https://github.com/ilang-ai/Imprint) | Your AI’s DNA: one skill for memory, compression, onboarding, code review, debugging, planning, progress tracking, testing, git workflow, and SEO. It learns your patterns from conversations, encodes them in structure, and carries them across platforms. Use it for any code, project, document, feature, commit, or new session. |
-| [**AutoCode**](https://github.com/ilang-ai/autocode) | You say it. AutoCode ships it. 48 skills. Code to deployment in one session. iLang v5.0 judgment + secret-safe deploys. Free forever. |
-| [**iReview**](https://github.com/ilang-ai/iReview) | AI-to-AI code review with iLang v5.0 vector judgment. Any model reviews your code; severity judged across dimensions, not keyword-matched. |
-| [**OpenClaw Skills**](https://github.com/ilang-ai/ilang-openclaw) | iLang skills for OpenClaw, Hermes, and any AI agent. 88 verbs, zero install, zero ambiguity. |
-| [**Mem-Forever**](https://github.com/ilang-ai/Mem-Forever) | Every AI tool forgets you after every session. This repo doesn't. Use it as a template, make it private, and your AI remembers you across sessions, tools and models (3.3.2). |
-| [**ZeroCode**](https://github.com/ilang-ai/trae) | 40 Chinese skills for Trae / VS Code. Zero code, zero config, zero English. |
-| [**TelegramGuard**](https://github.com/ilang-ai/TelegramGuard) | AI-powered Telegram group guardian. Anti-spam, vision, chat — all driven by iLang Prompt Spec. Fork → fill 2 secrets → deploy. Zero cost. |
-| [**AI See**](https://i.ilang.ai) | Give your AI eyes. `i.ilang.ai/https://any-url` into any conversation. |
-| [**ilang**](https://github.com/ilang-ai/ilang) | The iLang loader: gives any model the official iLang runtime, verified and cached (1.1.5). |
-| [**ilang-judge**](https://github.com/ilang-ai/ilang-judge) | The v5.0 judgment layer as a service: `POST /v1/judge`, observer plugins for Hermes and LangBot (0.3.2). |
-| [**ilang-guide**](https://github.com/ilang-ai/ilang-guide) | ilang.guide: how to set up iLang on your agent, one host per page. |
-| [**ilang-media-timeline**](https://github.com/ilang-ai/ilang-media-timeline) | Word-anchored video timeline engine for iLang blueprints; every file sealed with its Media-Chain 1.2 record (0.2.0). |
-| [**ilang-research**](https://github.com/ilang-ai/ilang-research) | research.ilang.ai, the research site. |
-| [**ilang.ai**](https://github.com/ilang-ai/ilang.ai) | Source of the official site and its agent-readable layer. |
-| [**open-webui**](https://github.com/ilang-ai/open-webui) | FluxPath: Open WebUI plus an iLang v5.0 judgment filter. |
-
----
-
-## Research
-
-| Paper | Status | Links |
-|-------|--------|-------|
-| The Inductive Dilemma of AI Hallucination | Published | [ResearchGate](https://doi.org/10.13140/RG.2.2.22821.97762) / [SSRN](https://papers.ssrn.com/abstract=6377219) |
-| Logic-Layer Attacks: Theory and Examples | Published | PDF |
-| Selective Forgetting Algorithm | In progress | |
-| Cross-Base Genetic Expression of AI Personality | Planned | |
-
-**ORCID:** [0009-0004-4540-8082](https://orcid.org/0009-0004-4540-8082)
-
----
-
-## Platforms
-
-Tested on: ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM. Results by model: [ilang.ai/benchmark](https://ilang.ai/benchmark/) (May 2026).
-
-Compatible agents: Claude Code, Codex, Cursor, Copilot, Gemini CLI, Windsurf, Trae, Cline, Roo, OpenClaw, DeepSeek-TUI, and more.
-
----
-
-## Distribution
-
-| Channel | Link |
-|---------|------|
-| Website | [ilang.ai](https://ilang.ai) / [ilang.cn](https://ilang.cn) |
-| npm | [@i-language/spec](https://www.npmjs.com/package/@i-language/spec) |
-| Hugging Face | [i-Lang/iLang-Spec](https://huggingface.co/datasets/i-Lang/iLang-Spec) |
-| Amazon (Book 1, narrative) | [I-Lang: I Language](https://www.amazon.com/dp/B0CZY6V3GM) |
-| Amazon (Book 2, specification) | [I-Lang Protocol Specification](https://www.amazon.com/dp/B0GX32GXF2) |
-| Research | [research.ilang.ai](https://research.ilang.ai) |
-
----
-
-## Get involved
-
-- [ilang.ai](https://ilang.ai)
-- Issues and discussions on any repo
-- contact@ilang.ai
-
-Every iLang project is **MIT-licensed** and **free forever**.
+<table>
+  <tr>
+    <th width="54%" align="left">Academic Research &amp; Monographs</th>
+    <th width="46%" align="left">Official Channels &amp; Compatibility</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <ul>
+        <li><b>Concept DOI:</b> <a href="https://doi.org/10.5281/zenodo.21821452"><code>10.5281/zenodo.21821452</code></a></li>
+        <li><b>ORCID:</b> <a href="https://orcid.org/0009-0004-4540-8082"><code>0009-0004-4540-8082</code></a> (Long Quan Zhu)</li>
+        <li><b>The Inductive Dilemma of AI Hallucination:</b> <a href="https://doi.org/10.13140/RG.2.2.22821.97762">ResearchGate</a> &middot; <a href="https://papers.ssrn.com/abstract=6377219">SSRN</a></li>
+        <li><b>Logic-Layer Attacks: Theory and Examples:</b> Published (<a href="https://research.ilang.ai">research.ilang.ai</a>)</li>
+        <li><b>Book 1 (Narrative):</b> <a href="https://www.amazon.com/dp/B0CZY6V3GM"><i>I-Lang: I Language</i> (Amazon)</a></li>
+        <li><b>Book 2 (Specification):</b> <a href="https://www.amazon.com/dp/B0GX32GXF2"><i>I-Lang Protocol Specification</i> (Amazon)</a></li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><b>Models Tested:</b> ChatGPT, Claude, Gemini, Grok, DeepSeek, Kimi, Qwen, GLM</li>
+        <li><b>Supported Harnesses:</b> Claude Code, Codex, Google Antigravity, Cursor, Gemini CLI, Hermes Agent, Windsurf, GitHub Copilot, OpenClaw, Cline, Roo Code, Trae</li>
+        <li><b>Registries:</b> <a href="https://www.npmjs.com/package/@i-language/spec">npm (<code>@i-language/spec</code>)</a> &middot; <a href="https://huggingface.co/i-Lang">Hugging Face (<code>i-Lang</code>)</a></li>
+        <li><b>Community &amp; Contact:</b> <a href="https://x.com/ilanginc">X (<code>@ilanginc</code>)</a> &middot; <a href="https://www.reddit.com/r/iLang/"><code>r/iLang</code></a> &middot; <a href="mailto:contact@ilang.ai"><code>contact@ilang.ai</code></a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 <div align="center">
 
-**iLang Inc.** / *Canada*
-
-<sub>Open standards for AI communication.</sub>
+**iLang Inc.** &middot; *Canada*<br/>
+<sub>Prompts beg. Protocols bind. &middot; MIT Licensed &middot; Free Forever</sub>
 
 </div>
