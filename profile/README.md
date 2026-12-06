@@ -18,7 +18,7 @@
   <a href="https://github.com/ilang-ai/ilang-spec/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-3b82f6?style=flat-square&labelColor=0b0e16" alt="MIT License"/></a>
 </p>
 
-<sub><b>Official Site:</b> <a href="https://ilang.ai">ilang.ai</a> &nbsp;&middot;&nbsp; <b>Specification:</b> <a href="https://ilang.ai/spec/">ilang.ai/spec</a> &nbsp;&middot;&nbsp; <b>Setup Guide:</b> <a href="https://ilang.guide">ilang.guide</a> &nbsp;&middot;&nbsp; <b>Research:</b> <a href="https://research.ilang.ai">research.ilang.ai</a> &nbsp;&middot;&nbsp; <b>Creator:</b> <a href="https://github.com/adsorgcn">Long Quan Zhu</a> (<a href="https://orcid.org/0009-0004-4540-8082">ORCID</a>)</sub>
+<sub><b>Official Site:</b> <a href="https://ilang.ai">ilang.ai</a> &nbsp;&middot;&nbsp; <b>Specification:</b> <a href="https://ilang.ai/spec/">ilang.ai/spec</a> &nbsp;&middot;&nbsp; <b>Setup Guide:</b> <a href="https://ilang.guide">ilang.guide</a> &nbsp;&middot;&nbsp; <b>Research:</b> <a href="https://research.ilang.ai">research.ilang.ai</a> &nbsp;&middot;&nbsp; <b>Creator:</b> iLang Inc.</sub>
 
 </div>
 
