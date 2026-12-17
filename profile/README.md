@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://ilang.ai"><img src="https://img.shields.io/badge/Website-ilang.ai-d4a858?style=flat-square&labelColor=0b0e16" alt="ilang.ai"/></a>
-  <a href="https://ilang.ai/spec/"><img src="https://img.shields.io/badge/Canon-v5.2.4-d4a858?style=flat-square&labelColor=0b0e16" alt="Canon v5.2.4"/></a>
+  <a href="https://ilang.ai/spec/"><img src="https://img.shields.io/badge/Canon-v5.2.5-d4a858?style=flat-square&labelColor=0b0e16" alt="Canon v5.2.5"/></a>
   <a href="https://mcp.ilang.ai/mcp"><img src="https://img.shields.io/badge/MCP-mcp.ilang.ai-82d493?style=flat-square&labelColor=0b0e16" alt="MCP Server"/></a>
   <a href="https://www.npmjs.com/package/@i-language/spec"><img src="https://img.shields.io/npm/v/@i-language/spec?style=flat-square&label=npm&labelColor=0b0e16&color=d4a858" alt="npm"/></a>
   <a href="https://huggingface.co/i-Lang"><img src="https://img.shields.io/badge/Hugging_Face-i--Lang-e0b96a?style=flat-square&labelColor=0b0e16" alt="Hugging Face"/></a>
@@ -68,7 +68,7 @@ iLang is a wire protocol for AI models and agents, not a syntax for humans to me
       <a href="https://github.com/ilang-ai/ilang-spec"><b>ilang-ai/ilang-spec</b></a>
       <img src="https://img.shields.io/github/stars/ilang-ai/ilang-spec?style=flat-square&color=d4a858&labelColor=12151e" align="right" alt="stars"/>
       <br/>
-      <sub><code>Canon 5.2.4</code> &middot; <b>The Protocol Constitution</b></sub><br/><br/>
+      <sub><code>Canon 5.2.5</code> &middot; <b>The Protocol Constitution</b></sub><br/><br/>
       <sub>88 primitive verbs, 13 Greek mathematical aliases, L0 to L3 execution governance, media regions/layers, and the 11-dimensional <code>f_v5</code> judgment layer.</sub>
     </td>
     <td width="50%" valign="top">
@@ -122,7 +122,7 @@ iLang is a wire protocol for AI models and agents, not a syntax for humans to me
 
 | Layer | Specification | Core Primitives & Guarantees |
 | :--- | :--- | :--- |
-| **L3 · Judgment** | [**v5.0** (Canon `5.2.4`)](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0.md) | **4 Axioms** (no constant rules, irreversibility gate, consistency check, externality conservation) &middot; **11-Dim Vector** (`intent`, `capability`, `consequence`, `relationship`, `certainty`, `authority`, `reversibility`, `evidence`, `sovereignty`, `inertia`, `externality`) &middot; **4 Survival Boundaries** &middot; **8 Frozen Modes** (`M1 EXEC_AUTO` to `M8 STOP`) |
+| **L3 · Judgment** | [**v5.0** (Canon `5.2.5`)](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v5.0.md) | **4 Axioms** (no constant rules, irreversibility gate, consistency check, externality conservation) &middot; **11-Dim Vector** (`intent`, `capability`, `consequence`, `relationship`, `certainty`, `authority`, `reversibility`, `evidence`, `sovereignty`, `inertia`, `externality`) &middot; **4 Survival Boundaries** &middot; **8 Frozen Modes** (`M1 EXEC_AUTO` to `M8 STOP`) |
 | **L2 · Execution & Media** | [**v4.0 Final**](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.0-FINAL.md) &middot; [**v4.1**](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.1-MEDIA-PROFILE.md) &middot; [**v4.2**](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC-v4.2-MEDIA-REGIONS-AND-LAYERS.md) | **8 Governance Declarations**: `::UNTRUSTED{}` input isolation, `::STATUS{}` 3-tier authority, `::BUDGET{}` anti-shortcut guard, `::OBJECTIVE{}`, `::RUBRIC{}`, `::EVIDENCE{}`, `::PRIOR{}`, `::FALLBACK{}` + 20-key Media Profile, Masks, and Image Layers |
 | **L1 · Communication** | [**v3.0 Stable**](https://github.com/ilang-ai/ilang-spec/blob/main/SPEC.md) &middot; [**ilang-dict**](https://github.com/ilang-ai/ilang-dict) | **88 Verbs** across 9 categories &middot; **13 Greek Mathematical Aliases** (`Σ, Δ, φ, λ, Ω, ∇, μ, Π, ψ, ξ, ζ, θ, ∂`) &middot; **29 Core Modifiers** &middot; **25 Entities** &middot; Two plain-text syntaxes (`Operations` + `Declarations`) |
 
@@ -156,7 +156,7 @@ Validated with `0 errors / 0 warnings` under `ilang_grammar_validator.py --lint 
 
 | Repository | Role in Stack | Stars |
 | :--- | :--- | :---: |
-| [**ilang-spec**](https://github.com/ilang-ai/ilang-spec) | Canonical specification (`5.2.4`): `v3.0` grammar, `v4.0/4.1/4.2` execution & media, `v5.0` vector judgment, and strict Python validator | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-spec?style=flat-square&color=d4a858&labelColor=12151e) |
+| [**ilang-spec**](https://github.com/ilang-ai/ilang-spec) | Canonical specification (`5.2.5`): `v3.0` grammar, `v4.0/4.1/4.2` execution & media, `v5.0` vector judgment, and strict Python validator | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-spec?style=flat-square&color=d4a858&labelColor=12151e) |
 | [**ilang-dict**](https://github.com/ilang-ai/ilang-dict) | Complete lexical reference for 88 verbs, 13 Greek symbols, 29 core modifiers, 20 media keys, and 25 entities ([ilang.ai/dictionary](https://ilang.ai/dictionary/)) | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-dict?style=flat-square&color=d4a858&labelColor=12151e) |
 | [**ilang-conformance**](https://github.com/ilang-ai/ilang-conformance) | Gold test corpora and standard-library scorer for grammar, execution, and judgment tracks ([45-run scoreboard](https://github.com/ilang-ai/ilang-conformance/blob/main/report/SCOREBOARD.md)) | ![stars](https://img.shields.io/github/stars/ilang-ai/ilang-conformance?style=flat-square&color=d4a858&labelColor=12151e) |
 | [**iml-protocol**](https://github.com/ilang-ai/iml-protocol) | **IML (`0.6.2`)**: fixed-width machine encoding compiled from and decompiled back to human-readable iLang | ![stars](https://img.shields.io/github/stars/ilang-ai/iml-protocol?style=flat-square&color=d4a858&labelColor=12151e) |
